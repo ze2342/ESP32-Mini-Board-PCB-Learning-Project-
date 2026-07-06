@@ -2,6 +2,23 @@
 
 A custom **4-layer ESP32-C3 development board** designed in **KiCad 10** as part of my PCB design learning journey. This project was built by following a YouTube tutorial to gain hands-on experience with professional PCB design workflows, including schematic capture, multilayer PCB layout, routing, power distribution, and design verification.
 
+## Preview
+
+### Schematic
+![Schematic](Images/schematic.png)
+
+### PCB Layout
+![PCB Layout](Images/pcb.png)
+
+### PCB Top
+![PCB Top](Images/pcb_top.png)
+
+### PCB Bottom
+![PCB Bottom](Images/pcb_bottom.png)
+
+### 3D View
+![3D View](Images/3dview.png)
+
 ## Features
 
 - ESP32-C3-WROOM-02 module
@@ -23,15 +40,17 @@ A custom **4-layer ESP32-C3 development board** designed in **KiCad 10** as part
 
 ## Project Structure
 
-```
-├── Hardware/
+```text
+├── Kicad/
 │   ├── ESP32-C3.kicad_pro
 │   ├── ESP32-C3.kicad_sch
 │   └── ESP32-C3.kicad_pcb
 ├── Images/
-│   ├── pcb-top.png
-│   ├── pcb-bottom.png
-│   └── pcb-3d.png
+│   ├── schematic.png
+│   ├── pcb.png
+│   ├── pcb_top.png
+│   ├── pcb_bottom.png
+│   └── 3dview.png
 └── README.md
 ```
 
